@@ -1,0 +1,63 @@
+// ==========================================
+// File: Tang Nano 9K Constraints (V4 - Full)
+// ==========================================
+
+// --- Clock ---
+IO_LOC "clk" 52;
+IO_PORT "clk" PULL_MODE=UP;
+
+// --- Buttons ---
+IO_LOC "btn[0]" 3;
+IO_PORT "btn[0]" PULL_MODE=UP;
+IO_LOC "btn[1]" 4;
+IO_PORT "btn[1]" PULL_MODE=UP;
+
+// --- LED ---
+IO_LOC "led[0]" 10;
+IO_LOC "led[1]" 11;
+IO_LOC "led[2]" 13;
+IO_LOC "led[3]" 14;
+IO_LOC "led[4]" 15;
+IO_LOC "led[5]" 16;
+
+// --- UART ---
+IO_LOC "uart_tx_pin" 17;
+IO_PORT "uart_tx_pin" PULL_MODE=NONE DRIVE=8;
+IO_LOC "uart_rx_pin" 18;
+IO_PORT "uart_rx_pin" PULL_MODE=UP;
+
+// --- I2C (unused) ---
+IO_LOC "i2c_scl" 25;
+IO_PORT "i2c_scl" PULL_MODE=NONE DRIVE=8;
+IO_LOC "i2c_sda" 26;
+IO_PORT "i2c_sda" PULL_MODE=NONE DRIVE=8;
+
+// --- Keypad ROW (output) ---
+IO_LOC "kp_row[0]" 27;
+IO_PORT "kp_row[0]" PULL_MODE=NONE DRIVE=8;
+IO_LOC "kp_row[1]" 28;
+IO_PORT "kp_row[1]" PULL_MODE=NONE DRIVE=8;
+IO_LOC "kp_row[2]" 35;
+IO_PORT "kp_row[2]" PULL_MODE=NONE DRIVE=8;
+IO_LOC "kp_row[3]" 36;
+IO_PORT "kp_row[3]" PULL_MODE=NONE DRIVE=8;
+
+// --- Keypad COL (input) ---
+IO_LOC "kp_col[0]" 37;
+IO_PORT "kp_col[0]" PULL_MODE=UP;
+IO_LOC "kp_col[1]" 38;
+IO_PORT "kp_col[1]" PULL_MODE=UP;
+IO_LOC "kp_col[2]" 39;  
+IO_PORT "kp_col[2]" PULL_MODE=UP;
+IO_LOC "kp_col[3]" 40;
+IO_PORT "kp_col[3]" PULL_MODE=UP;
+
+// --- TFT ST7789 SPI ---
+IO_LOC "tft_sck" 29;
+IO_PORT "tft_sck" PULL_MODE=NONE DRIVE=8;
+IO_LOC "tft_sda" 30;
+IO_PORT "tft_sda" PULL_MODE=NONE DRIVE=8;
+IO_LOC "tft_res" 33;
+IO_PORT "tft_res" PULL_MODE=NONE DRIVE=8;
+IO_LOC "tft_dc" 34;
+IO_PORT "tft_dc" PULL_MODE=NONE DRIVE=8;
